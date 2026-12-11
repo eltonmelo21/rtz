@@ -144,3 +144,7 @@ Versions are named by date, as in `2026.12.11`. What changed in each one is in t
 With gratitude to **Tulku Thadral Rinpoche**, who is bestowing these empowerments online, to the **Vajrayana Foundation** for the Companion and the Tracker, and to the **Tsadra Foundation** for the texts. Thanks to **Losang**, who asked for this list.
 
 *Shared by participants as a study aid. For official information, please refer to the Vajrayana Foundation and the Tsadra Foundation.*
+
+---
+
+Made with 🙏 in Osasco, São Paulo, Brazil 🙂
