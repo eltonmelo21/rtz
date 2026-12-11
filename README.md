@@ -75,6 +75,7 @@ Special thanks to:
 - **Alvin**, for the mantras.
 - **Anton**, for the format of the AI translation documents of the empowerments.
 - **Kirk**, who asked for this primer.
+- **Mort**, of the Tsadra Foundation, for his clarifications.
 - **Losang**, for the idea of the list of the day's empowerments.
 
 ## Contributing

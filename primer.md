@@ -128,6 +128,7 @@ Special thanks to:
 - **Alvin**, for the mantras.
 - **Anton**, for the format of the AI translation documents of the empowerments.
 - **Kirk**, who asked for this primer.
+- **Mort**, of the Tsadra Foundation, for his clarifications.
 
 ---
 
