@@ -10,6 +10,7 @@ Community notes for practitioners who receive the empowerments of the Rinchen Te
 
 ## Where to Start
 
+- [Today's empowerment list](docs/empowerment-list.md): a Claude skill that builds the list of the empowerments, with their dates and the links to their texts and tsaglis, for the day you ask
 - [Please read first](#please-read-first): who these texts are for
 - [The Primer](primer.md): find the ritual text of an empowerment and ask Claude to translate and summarize it, step by step
 - [Another way: give Claude the link](primer.md#another-way-give-claude-the-link): if you use Chrome with the Claude in Chrome extension
@@ -60,7 +61,8 @@ This repository shows how to connect the schedule to the texts.
 ## What's Here
 
 - **[`primer.md`](primer.md):** a step-by-step guide, with a ready prompt for Claude and real examples.
-- **Coming soon:** a Claude skill that does these steps for you, from the Tracker to the translation.
+- **[`docs/empowerment-list.md`](docs/empowerment-list.md):** the `rtz-empowerment-list` skill, which builds the day's list of the empowerments as a page and a spreadsheet. Its code is in [`skills/rtz-empowerment-list`](skills/rtz-empowerment-list).
+- **Coming soon:** a Claude skill that finds the text of an empowerment and translates it, as in the primer.
 
 > [!TIP]
 > Use the link the Tracker gives you, and check the title at the top of the Tsadra page before you copy the text.
