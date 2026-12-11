@@ -8,7 +8,7 @@
 
 Notes shared by participants, for practitioners who receive the empowerments of the Rinchen Terdzö 2026–2027 and want to find and read the texts connected with them.
 
-## Please Read First
+## Who This Is For
 
 > [!IMPORTANT]
 > These texts and tools are for practitioners who have received the empowerments.
@@ -18,7 +18,7 @@ Notes shared by participants, for practitioners who receive the empowerments of 
 - We trust each practitioner to keep the samaya they took on with these empowerments.
 - AI translations can be wrong. For questions of meaning and practice, please ask your Lama.
 
-## Where to Start
+## How to Use It
 
 Choose one of 3 ways:
 
