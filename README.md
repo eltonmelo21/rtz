@@ -10,11 +10,11 @@ Community notes for practitioners who receive the empowerments of the Rinchen Te
 
 ## Where to Start
 
-- [Today's empowerment list](docs/empowerment-list.md): a Claude skill that builds the list of the empowerments, with their dates and the links to their texts and tsaglis, for the day you ask
 - [Please read first](#please-read-first): who these texts are for
 - [The Primer](primer.md): find the ritual text of an empowerment and ask Claude to translate and summarize it, step by step
 - [Another way: give Claude the link](primer.md#another-way-give-claude-the-link): if you use Chrome with the Claude in Chrome extension
 - [A small note on Tsadra page codes](primer.md#a-small-note-on-tsadra-page-codes): how to find the right page in a few volumes
+- [Today's empowerment list](docs/empowerment-list.md): a Claude skill that builds the list of the empowerments, with their dates and the links to their texts and tsaglis, for the day you ask
 
 ## Please Read First
 
