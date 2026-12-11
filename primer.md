@@ -2,6 +2,9 @@
 
 For anyone who wants to read the text of an empowerment they received, without being an AI expert.
 
+> [!TIP]
+> Prefer Claude to do these steps for you? The [rtz-empowerment-text](docs/empowerment-text.md) skill finds the text from the number, title or date of the empowerment and translates it with the same prompt.
+
 ## Before You Start
 
 - Use this only for empowerments you have received.

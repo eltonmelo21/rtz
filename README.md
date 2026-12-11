@@ -10,11 +10,15 @@ Community notes for practitioners who receive the empowerments of the Rinchen Te
 
 ## Where to Start
 
-- [Please read first](#please-read-first): who these texts are for
-- [The Primer](primer.md): find the ritual text of an empowerment and ask Claude to translate and summarize it, step by step
-- [Another way: give Claude the link](primer.md#another-way-give-claude-the-link): if you use Chrome with the Claude in Chrome extension
-- [A small note on Tsadra page codes](primer.md#a-small-note-on-tsadra-page-codes): how to find the right page in a few volumes
-- [Today's empowerment list](docs/empowerment-list.md): a Claude skill that builds the list of the empowerments, with their dates and the links to their texts and tsaglis, for the day you ask
+First, please read [who these texts are for](#please-read-first). Then choose one of 3 ways:
+
+1. **[The Primer](primer.md): copy and paste.** Find the ritual text in the Empowerment Tracker, copy the Tibetan from the Tsadra page and paste it into Claude with a ready prompt. Nothing to install, and it works on any device, also on a phone. If you use Chrome with the Claude in Chrome extension, you can [give Claude the link](primer.md#another-way-give-claude-the-link) instead of copying.
+2. **[The text of an empowerment](docs/empowerment-text.md): a skill that does the steps for you.** Give Claude the number, title or date of an empowerment. Claude finds the ritual text, checks that it is the right page and gives you the translation as a file. You install it once.
+3. **[Today's empowerment list](docs/empowerment-list.md): a skill for the schedule.** Claude builds the list of all the empowerments, with their dates and the links to their texts and tsaglis, as a page and a spreadsheet, for the day you ask. You install it once.
+
+The 2 skills need code execution turned on in Claude; their guides show how, step by step.
+
+In a few volumes, the code in the Tsadra page address does not match the text number: [a small note on Tsadra page codes](primer.md#a-small-note-on-tsadra-page-codes) shows how to find the right page.
 
 ## Please Read First
 
@@ -60,9 +64,9 @@ This repository shows how to connect the schedule to the texts.
 
 ## What's Here
 
-- **[`primer.md`](primer.md):** a step-by-step guide, with a ready prompt for Claude and real examples.
+- **[`primer.md`](primer.md):** a step-by-step guide to copy and paste, with a ready prompt for Claude and real examples.
+- **[`docs/empowerment-text.md`](docs/empowerment-text.md):** the `rtz-empowerment-text` skill, which finds the ritual text of an empowerment and translates it into a file, as in the primer. Its code is in [`skills/rtz-empowerment-text`](skills/rtz-empowerment-text).
 - **[`docs/empowerment-list.md`](docs/empowerment-list.md):** the `rtz-empowerment-list` skill, which builds the day's list of the empowerments as a page and a spreadsheet. Its code is in [`skills/rtz-empowerment-list`](skills/rtz-empowerment-list).
-- **Coming soon:** a Claude skill that finds the text of an empowerment and translates it, as in the primer.
 
 > [!TIP]
 > Use the link the Tracker gives you, and check the title at the top of the Tsadra page before you copy the text.
