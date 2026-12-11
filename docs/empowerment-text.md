@@ -125,16 +125,16 @@ When you read:
 
 The translation is in English. For another language, ask for it, for example "in Portuguese". Claude translates from the Tibetan into English first and then into your language, and says so in the file.
 
-## If Something Goes Wrong
+## If Something Does Not Work
 
-| What Claude says | What it means | What to do |
-|---|---|---|
-| **BLOCKED** | Claude could not reach the Vajrayana Foundation site. | Give Claude the Tsadra link from the Tracker, or do step 2 and ask again in a new conversation. |
-| **No ritual text** | The Companion has no confirmed text for this empowerment. | Nothing to translate for now. The link may appear later. |
-| **No Tibetan** | The Tsadra page is empty or has only a scanned PDF. | Nothing to translate for now. |
-| **The code differs** | The page you opened or pasted is not the one the Companion links. | Open the link Claude gives you and copy again. |
-| The answer is only a short summary | Claude could not read the page in Chrome. | Check that Chrome is open and the extension is connected, or copy and paste. |
-| **DATA** | The site changed the way it publishes its data. | Give Claude the Tsadra link from the Tracker, and please open an [issue](https://github.com/eltonmelo21/rtz/issues). |
+Most of the time, Claude explains what happened and what to do next. Nothing breaks, and you can always fall back on the [Primer](../primer.md). Some cases you may meet:
+
+- **Claude cannot reach the Vajrayana Foundation site.** Your Claude settings may not allow it yet. Claude then asks you for the Tsadra link, which you find in the [Empowerment Tracker](https://rctd-companion.vajrayana.org/empowerment-tracker). If you prefer, do step 2 and ask again in a new conversation.
+- **The empowerment has no ritual text yet.** The Companion has not confirmed a text for it. There is nothing to translate for now; the link may appear later.
+- **The Tsadra page has no Tibetan to copy.** Some pages are empty or have only a scanned PDF. There is nothing to translate for now.
+- **The page is not the one the Companion links.** It happens when another page was opened or copied. Open the link Claude gives you and copy again.
+- **Claude gives only a short summary of the page.** Claude could not read it in Chrome. Check that Chrome is open and the extension is connected, or simply copy and paste.
+- **Claude says the site changed its data.** The Vajrayana Foundation may have changed how it publishes the schedule. Give Claude the Tsadra link from the Tracker, and, if you can, let us know in an [issue](https://github.com/eltonmelo21/rtz/issues), so the skill can be updated.
 
 ## Update to a New Version
 
