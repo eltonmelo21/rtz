@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rinchen Terdzö Empowerments</title>
+<meta name="claude:search" content="A searchable list of the Rinchen Terdzö empowerments, grouped by date, with English and Tibetan titles. People filter by date, section or links and open the related ritual texts and tsagli galleries in the Tsadra catalogue. It looks like a calm schedule of cards, similar to a conference programme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700&family=Noto+Serif:ital,wght@0,400;0,600;1,400&family=Noto+Sans+Mono:wght@400;500&family=Noto+Serif+Tibetan:wght@400;600&display=swap">
+<style>
+:root{
+  --bg:#fbfaf7;--card:#ffffff;--ink:#1f2328;--muted:#5f6670;--line:#e4e1da;
+  --accent:#8a3b12;--accent-soft:#f6ece4;--chip:#eef1f4;
+  --sans:"Noto Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif:"Noto Serif",Georgia,serif;
+  --mono:"Noto Sans Mono",ui-monospace,Menlo,Consolas,monospace;
+  --bo:"Noto Serif Tibetan","Microsoft Himalaya","Jomolhari",serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme=light]){--bg:#15171a;--card:#1d2024;--ink:#e8e6e1;--muted:#a3a9b1;--line:#30343a;--accent:#e39a6c;--accent-soft:#2c231d;--chip:#262a30}
+}
+:root[data-theme=dark]{--bg:#15171a;--card:#1d2024;--ink:#e8e6e1;--muted:#a3a9b1;--line:#30343a;--accent:#e39a6c;--accent-soft:#2c231d;--chip:#262a30}
+*{box-sizing:border-box}
+html{scroll-padding-top:9rem}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--serif)}
+header.top{max-width:1100px;margin:0 auto;padding:1.6rem 1rem .6rem}
+h1{font:700 1.8rem/1.2 var(--sans);margin:0 0 .5rem}
+.sub{color:var(--muted);margin:0;font-size:.95rem}
+.notice{margin:.8rem 0 0;padding:.6rem .8rem;border-left:3px solid var(--accent);background:var(--accent-soft);border-radius:6px;font-size:.92rem}
+.notice a{color:var(--accent)}
+.notice strong{font-family:var(--sans);font-weight:600}
+.sub a{color:var(--accent)}
+.controls{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+.controls .in{max-width:1100px;margin:0 auto;padding:.7rem 1rem;display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+input[type=search],select{font:.92rem var(--mono);color:inherit;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.45rem .6rem;min-height:2.3rem}
+input[type=search]{flex:1 1 260px}
+select{flex:0 1 auto;max-width:100%}
+#date{max-width:340px}
+button{font:500 .92rem var(--sans);color:var(--accent);background:var(--accent-soft);border:1px solid transparent;border-radius:8px;padding:.45rem .8rem;cursor:pointer;min-height:2.3rem}
+button:hover{border-color:var(--accent)}
+.count,label.chk{font-family:var(--sans);}
+label.chk{display:flex;gap:.35rem;align-items:center;color:var(--muted);font-size:.92rem;white-space:nowrap}
+.count{color:var(--muted);font-size:.9rem;margin-left:auto}
+main{max-width:1100px;margin:0 auto;padding:.4rem 1rem 3rem}
+.day{margin-top:1.4rem}
+.day h2{font:600 1.05rem/1.3 var(--sans);margin:0 0 .3rem}
+.item{display:grid;grid-template-columns:4.2rem 1fr;gap:.2rem 1rem;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;margin:.45rem 0}
+.num{font:600 1.05rem var(--sans);color:var(--accent)}
+.en{font-weight:600}
+.bo{font-family:var(--bo);font-size:1.12rem;line-height:1.9;color:var(--ink);margin-top:.1rem}
+.meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.45rem;align-items:center}
+.chip{background:var(--chip);border-radius:999px;padding:.08rem .6rem;font:.8rem var(--sans);color:var(--muted)}
+.meta a{font:.8rem var(--mono);color:var(--accent);text-decoration:none;border:1px solid var(--line);border-radius:6px;padding:.1rem .5rem}
+.meta a:hover{border-color:var(--accent)}
+.none{font-size:.82rem;color:var(--muted);font-style:italic}
+mark{background:#ffe9a8;color:#1f2328;border-radius:2px}
+.empty{color:var(--muted);text-align:center;padding:3rem 0}
+footer a{color:var(--accent)}
+footer{max-width:1100px;margin:0 auto;padding:1rem;color:var(--muted);font:.85rem/1.5 var(--sans);border-top:1px solid var(--line)}
+@media (max-width:640px){
+  .item{grid-template-columns:1fr}
+  #date{max-width:none;flex:1 1 100%}
+}
+@media print{
+  .controls{position:static}.controls .in>*:not(.count){display:none}
+  .item{break-inside:avoid;border-color:#ccc}
+  body{background:#fff}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Rinchen Terdzö Empowerments</h1>
+  <p class="sub">Data from the Vajrayana Foundation Companion. Texts and tsaglis are in the <a href="https://rtz.tsadra.org/" target="_blank" rel="noopener">Tsadra catalogue</a>.</p>
+  <p class="notice"><strong>Generated on <span id="retrieved"></span></strong>, with the data available that day. The schedule is updated as the empowerments are given, so please always check dates in the official <a href="https://rctd-companion.vajrayana.org/empowerment-tracker" target="_blank" rel="noopener">Empowerment Tracker</a>.<span id="stale"></span></p>
+</header>
+
+<div class="controls"><div class="in">
+  <input type="search" id="q" placeholder="Search title, number or code" aria-label="Search">
+  <select id="date" aria-label="Date"><option value="">All dates</option></select>
+  <select id="section" aria-label="Section"><option value="">All sections</option></select>
+  <select id="links" aria-label="Links">
+    <option value="">All entries</option>
+    <option value="text">With text link</option>
+    <option value="notext">Without text link</option>
+  </select>
+  <button id="today" type="button">Today</button>
+  <button id="reset" type="button">Clear</button>
+  <span class="count" id="count"></span>
+</div></div>
+
+<main id="list"></main>
+
+<footer>Shared by participants as a study aid. Numbers follow the original transmission sequence, so some numbers are intentionally absent, and dates follow the changes published in the Companion.
+In the Tsadra catalogue, a tsagli gallery belongs to a text, so several empowerments of one cycle may share the same gallery.
+Made with rtz-empowerment-list.skill, version <span id="version"></span>, from <a href="https://github.com/eltonmelo21/rtz" target="_blank" rel="noopener">github.com/eltonmelo21/rtz</a>.</footer>
+
+<script>
+const DATA = /*__DATA__*/null;
+(function(){
+  const rows = DATA.rows;
+  const $ = id => document.getElementById(id);
+
+  const fmtDate = iso => {
+    const [y,m,d] = iso.split("-").map(Number);
+    return new Date(y, m-1, d).toLocaleDateString("en-US", {weekday:"short", month:"short", day:"numeric", year:"numeric"});
+  };
+  $("retrieved").textContent = fmtDate(DATA.retrieved);
+  $("version").textContent = DATA.version || "";
+  if (!DATA.live) $("stale").textContent = " The published date changes could not be read on that day, so these are the dates first planned.";
+  const fmtShort = iso => { const [y,m,d] = iso.split("-").map(Number); return new Date(y, m-1, d).toLocaleDateString("en-US", {month:"short", day:"numeric"}); };
+  const code = url => decodeURIComponent(url.split("/").pop().replace("Category:","").replace(/#.*$/,"")).replace(/^Terdzo-/,"");
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const norm = s => String(s).normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+
+  rows.forEach(r => {
+    r._hay = norm([r.n, r.en, r.bo, r.section, ...r.texts.map(code)].join(" "));
+  });
+
+  const dates = [...new Set(rows.map(r => r.date))].sort();
+  const dayOf = {};
+  rows.forEach(r => { dayOf[r.date] = r.day; });
+  dates.forEach(d => {
+    const o = document.createElement("option");
+    o.value = d; o.textContent = fmtDate(d) + (dayOf[d] ? "  ·  Day " + dayOf[d] : "");
+    $("date").appendChild(o);
+  });
+  [...new Set(rows.map(r => r.section))].sort().forEach(s => {
+    const o = document.createElement("option"); o.value = o.textContent = s; $("section").appendChild(o);
+  });
+
+  function highlight(text, terms){
+    let out = esc(text);
+    terms.forEach(t => {
+      if (t.length < 2) return;
+      const re = new RegExp("(" + t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&") + ")", "ig");
+      out = out.replace(re, "<mark>$1</mark>");
+    });
+    return out;
+  }
+
+  function render(){
+    const q = norm($("q").value.trim());
+    const terms = q ? q.split(/\s+/) : [];
+    const date = $("date").value, section = $("section").value, links = $("links").value;
+    const shown = rows.filter(r =>
+      (!date || r.date === date) &&
+      (!section || r.section === section) &&
+      (links !== "text" || r.texts.length) &&
+      (links !== "notext" || !r.texts.length) &&
+      terms.every(t => r._hay.includes(t))
+    );
+    $("count").textContent = "Showing " + shown.length + " of " + rows.length;
+    if (!shown.length){ $("list").innerHTML = '<p class="empty">No empowerment matches these filters.</p>'; return; }
+    let html = "", cur = null;
+    for (const r of shown){
+      if (r.date !== cur){
+        if (cur !== null) html += "</section>";
+        cur = r.date;
+        html += '<section class="day" id="d-' + r.date + '"><h2>' + esc(fmtDate(r.date)) + (r.day ? " · Day " + r.day : "") + "</h2>" +
+                "";
+      }
+      const textLinks = r.texts.map(u => '<a href="' + esc(u) + '" target="_blank" rel="noopener">Text ' + esc(code(u)) + "</a>").join("");
+      const tsLinks = r.tsagli.map(u => '<a href="' + esc(u) + '" target="_blank" rel="noopener">Tsaglis ' + esc(code(u)) + "</a>").join("");
+      const movedChip = r.planned && r.planned !== r.date ? '<span class="chip">First planned for ' + esc(fmtShort(r.planned)) + "</span>" : "";
+      const noteChip = r.note ? '<span class="chip">' + esc(r.note) + "</span>" : "";
+      html += '<article class="item"><div class="num">' + r.n + "</div><div>" +
+              '<div class="en">' + highlight(r.en, terms) + "</div>" +
+              '<div class="bo" lang="bo">' + highlight(r.bo, terms) + "</div>" +
+              '<div class="meta"><span class="chip">' + esc(r.section) + "</span>" + movedChip + noteChip +
+              (textLinks || '<span class="none">No text link yet</span>') + tsLinks + "</div></div></article>";
+    }
+    html += "</section>";
+    $("list").innerHTML = html;
+  }
+
+  let timer;
+  $("q").addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 150); });
+  ["date","section","links"].forEach(id => $(id).addEventListener("change", render));
+  $("reset").addEventListener("click", () => { $("q").value = ""; $("date").value = ""; $("section").value = ""; $("links").value = ""; render(); });
+  $("today").addEventListener("click", () => {
+    const t = new Date(); const iso = t.getFullYear() + "-" + String(t.getMonth()+1).padStart(2,"0") + "-" + String(t.getDate()).padStart(2,"0");
+    const next = dates.find(d => d >= iso) || dates[dates.length-1];
+    $("q").value = ""; $("date").value = next; render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>
