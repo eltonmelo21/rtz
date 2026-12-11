@@ -117,13 +117,13 @@ Make today's list and tell me what changed since this one.
 
 Claude lists the empowerments that moved to another date and the text links that appeared.
 
-## If Something Goes Wrong
+## If Something Does Not Work
 
-| What Claude says | What it means | What to do |
-|---|---|---|
-| **BLOCKED** | Claude could not reach the Vajrayana Foundation site. | Do step 2, then ask again in a new conversation. |
-| **WARNING**: the date changes could not be read | The list was made, but with the dates first planned. The page says so on top. | Ask again later. Meanwhile, use the Tracker. |
-| **DATA** | The site changed the way it publishes its data. | Please open an [issue](https://github.com/eltonmelo21/rtz/issues), so the skill can be updated. |
+Most of the time, Claude explains what happened and what to do next. Nothing breaks, and the [Empowerment Tracker](https://rctd-companion.vajrayana.org/empowerment-tracker) is always there. Some cases you may meet:
+
+- **Claude cannot reach the Vajrayana Foundation site.** Your Claude settings may not allow it yet. Do step 2, then ask again in a new conversation.
+- **The list comes with the dates first planned.** Claude could not read the latest date changes that day, and the page says so on top. Ask again later, and meanwhile check the dates in the Tracker.
+- **Claude says the site changed its data.** The Vajrayana Foundation may have changed how it publishes the schedule. If you can, let us know in an [issue](https://github.com/eltonmelo21/rtz/issues), so the skill can be updated.
 
 ## Update to a New Version
 

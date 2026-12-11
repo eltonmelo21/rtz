@@ -59,12 +59,6 @@ Two resources make this possible:
 
 This repository helps connect the schedule to the texts, and read them with Claude.
 
-## What's Here
-
-- **[`primer.md`](primer.md):** the copy and paste guide.
-- **[`docs/`](docs):** the guides of the skills, with their changelogs and images.
-- **[`skills/`](skills):** the code of the skills. To install a skill, download its `.skill` file from the link in its guide.
-
 ## Thanks
 
 With deep gratitude to **Tulku Thadral Rinpoche**, who is bestowing these empowerments online, a historic offering for practitioners around the world.
